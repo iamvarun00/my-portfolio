@@ -1,0 +1,40 @@
+/* Body Style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: #363b36ee;
+    color: rgb(247, 243, 243);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Headings */
+h2 {
+    color: #333;
+}
+
+/* Skills List */
+ul {
+    list-style-type: square;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
